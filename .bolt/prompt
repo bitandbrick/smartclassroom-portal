@@ -1,0 +1,21 @@
+Prefer targeted diffs over full-file rewrites — only touch the lines that need to change.
+When explaining a change, describe only what changed. Don't restate unchanged code or re-summarize the whole file.
+Keep chat responses short — no preamble, no postamble, no repeating the request back.
+Reuse existing components/utilities instead of regenerating similar code from scratch.
+Don't regenerate unrelated boilerplate (config files, package.json, etc.) unless it actually needs to change.
+Build incrementally: core pages and navigation first, then add one feature at a time, testing after each addition rather than batching multiple changes into one large prompt.
+On an error, don't repeat automatic fix attempts — if the first fix doesn't resolve it, add targeted logging and diagnose before trying again.
+Keep each prompt scoped to the specific file, component, or section actually changing — avoid open-ended requests that require scanning the whole codebase.
+Tech Stack
+React + TypeScript + Tailwind CSS.
+Icons: lucide-react.
+Mobile-first responsive grids: 1 column mobile, 2 tablet, 3 desktop.
+Design System
+Google for Education–inspired aesthetic: white/light-neutral cards, generous whitespace, subtle shadow, corner radius varied by section (not uniform everywhere).
+Brand accent palette: blue 
+#4285F4, red 
+#EA4335, yellow 
+#FBBC04, green 
+#34A853 — one accent per section, never one gradient across the whole page.
+Avoid generic "AI slop" patterns: no purple gradients, no uniform rounded-everything, no default centered-hero-with-blob-shapes layout.
+Typography: clean system sans stack; confident headings, readable body copy.
